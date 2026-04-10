@@ -1,0 +1,102 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Testing
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.conda/
+conda-env/
+virtualenv/
+.virtualenv/
+
+# IDE / editors
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+*.swp
+*~
+# PyCharm
+*.iml
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+/media/
+# Migrations (optional: keep them if you track schema changes)
+*/migrations/
+
+# FastAPI (same as Python)
+
+# PostgreSQL
+*.sql
+*.dump
+pgdata/
+# If you use pgadmin backups
+*.backup
+
+# React / Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+/build
+/public/static/
+.next/
+dist/
+tmp/
+
+# Environment variables
+.env
+.env.*
+.envrc
+.env.*.local
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Coverage
+coverage/
+*.cover
+*.coverage
+*.gcov
+*.gcda
+*.gcno
+
+# Misc
+downloads/
+*.orig
+*.rej
+# End of .gitignore
