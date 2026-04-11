@@ -107,6 +107,5 @@ Download only content you own or have permission to save. You are responsible fo
 - Change folder: edit `out_dir = "downloads"`
 - Auto-pick without prompt: set `video = unique[resolutions[0]]` and skip input
 - Force 1080p max: filter by `if int(s.resolution[:-1]) <= 1080`
-```
 
-Want me to also give you the VP9/MKV version as a separate `yt_best.py` so you have both an MP4-for-phones build and a true-best-quality build?
+
